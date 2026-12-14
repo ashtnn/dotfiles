@@ -3,6 +3,9 @@ include ./exec
 
 set $mod Mod4
 
+#Wallpaper
+output * bg ~/.config/sway/wallpapers/gentoo-purple.jpg fill
+
 # movement keys
 set $left h
 set $down j

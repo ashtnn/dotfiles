@@ -16,7 +16,8 @@
 	"modules-center": [
 	],
 	"modules-right": [
-		"tray",
+		"wireplumber",
+    "tray",
 		"battery",
 		"network"
 	],
@@ -34,6 +35,14 @@
 		"tooltip-format": "CPU Usage: {usage}%\nLoad: {load}\nLoad Average: {load1} / {load5} / {load15}\nFrequency: {avg_frequency} GHz"
 	
 	},
+
+
+  "wireplumber": {
+      "format": "{volume}% \uf028",
+      "format-muted": "\udb81\udf5f"
+  },
+
+
 
 	"memory": {
 		"format": "{}% "
