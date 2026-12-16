@@ -16,7 +16,8 @@
 	"modules-center": [
 	],
 	"modules-right": [
-		"wireplumber",
+		"backlight",
+    "wireplumber",
     "tray",
 		"battery",
 		"network"
@@ -42,7 +43,12 @@
       "format-muted": "\udb81\udf5f"
   },
 
-
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon} {percent}%",
+    "format-icons": ["\udb80\udcde", "\udb80\udcdf", "\udb80\udce0"],
+    "scroll-step": 5,
+  },
 
 	"memory": {
 		"format": "{}% "
