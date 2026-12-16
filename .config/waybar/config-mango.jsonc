@@ -1,0 +1,104 @@
+{
+	// "layer": "top", // Waybar at top layer
+	// "position": "bottom", // Waybar position (top|bottom|left|right)
+	// "height": 30, // Waybar height (to be removed for auto height)
+	// "width": 1280, // Waybar width
+	"margin-top": 0,
+	"margin-left": 0,
+	"margin-right": 0,
+	"spacing": 8,
+	"modules-left": [
+    "mango/workspaces",
+    "mango/layout",
+	],
+
+	"modules-center": [
+    "mango/window"
+	],
+
+	"modules-right": [
+    "temperature",
+		"cpu",
+		"memory",
+		"backlight",
+    "wireplumber",
+    "tray",
+		"battery",
+		"network"
+  ],
+
+
+"mango/workspaces": {
+  "format": "{name}"
+},
+
+"mango/layout": {
+  "format": "[{symbol}]"
+},
+
+"mango/window": {
+  "format": "{app_id} {title}"
+},
+
+	"tray": {
+		"icon-size": 16,
+		"spacing": 10
+	},
+	"cpu": {
+		"interval": 2,
+		"format": "\udb82\udf44 {usage}% | {avg_frequency} GHz",
+		"tooltip": true,
+		"tooltip-format": "CPU Usage: {usage}%\nLoad: {load}\nLoad Average: {load1} / {load5} / {load15}\nFrequency: {avg_frequency} GHz"
+	
+	},
+
+
+  "wireplumber": {
+      "format": "{volume}% \uf028",
+      "format-muted": "\udb81\udf5f"
+  },
+
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon} {percent}%",
+    "format-icons": ["\udb80\udcde", "\udb80\udcdf", "\udb80\udce0"],
+    "scroll-step": 5
+  },
+
+	"memory": {
+		"format": "{}% "
+	},
+
+	"temperature": {
+		"critical-threshold": 80,
+		"format": "{temperatureC}°C {icon}",
+		"format-icons": ["", "", ""]
+	},
+
+    "network": {
+	"interface": "proton0",
+        "format-ethernet": "{icon} {ifname}",
+        "format-wifi": "{icon} {ifname}",
+        "format-disconnected": "\udb83\udc9c",
+        "format-icons": ["\udb82\udd2f", "\udb82\udd1f", "\udb82\udd22", "\udb82\udd25", "\udb82\udd28"],
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)",
+        "tooltip-format-ethernet": "{ipaddr} {signalStrength} {ifname}",
+        "tooltip-format-disconnected": "Disconnected"
+    },	
+
+    "battery": {
+		"states": {
+			// "good": 95,
+			"warning": 30,
+			"critical": 15
+		},
+		"format": "{icon} {capacity}%  {power}W",
+		"format-full": "{capacity}% {icon} {power}W",
+		"format-charging": "{capacity}% \uf1e6",
+		"format-plugged": "{capacity}% \uf1e6",
+		"format-alt": "{time} {icon}",
+		// "format-good": "", // An empty format will hide the module
+		// "format-full": "",
+		"format-icons": ["", "", "", "", ""]
+	}
+}

@@ -22,9 +22,12 @@
 		"battery",
 		"network"
 	],
+
 	"sway/workspaces": {
 		"format": "{name}"
 	},
+
+
 	"tray": {
 		"icon-size": 16,
 		"spacing": 10
